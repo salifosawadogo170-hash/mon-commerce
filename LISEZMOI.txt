@@ -1,0 +1,10 @@
+MON COMMERCE - application installable (marche sans internet)
+
+1) Mets TOUS les fichiers de ce dossier ensemble sur un hebergeur gratuit
+   (Netlify Drop : app.netlify.com/drop, ou GitHub Pages).
+2) Ouvre le lien obtenu dans Chrome sur ton telephone.
+3) Menu (3 points) > "Installer l'application" (ou "Ajouter a l'ecran d'accueil").
+4) Ouvre l'application une fois avec internet, puis elle marche en mode avion.
+
+Tes donnees sont gardees dans le telephone. Utilise "Copier mes donnees"
+(en bas de l'ecran Stock et credits) pour faire une sauvegarde.
