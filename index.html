@@ -12,7 +12,8 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 'Bricolage Grotesque',system-ui,sans-serif;max-width:640px;margin-inline:auto;padding:0 14px 90px}
 .top{background:var(--den);color:#fff;margin:0 -14px;padding:18px 18px 20px;border-bottom:3px dashed var(--thr)}
-:root[data-theme="dark"] .top,:root:not([data-theme="light"]) .top{color:#0f1726}
+:root[data-theme="dark"] .top{color:#0f1726}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .top{color:#0f1726}}
 .top small{opacity:.8;font-size:14px}
 .big{font-size:40px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
 .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:14px 0}
